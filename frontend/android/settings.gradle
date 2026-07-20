@@ -1,0 +1,5 @@
+include ':app'
+
+// Manual Capacitor Bridge Inclusion (Bypassing CLI failures)
+include ':capacitor-android'
+project(':capacitor-android').projectDir = new File(settingsDir, '../node_modules/@capacitor/android/capacitor')

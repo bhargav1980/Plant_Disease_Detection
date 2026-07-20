@@ -1,0 +1,21 @@
+{
+  "name": "plantcare-ai-consolidated",
+  "version": "1.0.0",
+  "description": "Premium Plant Disease Detection with PyTorch and React",
+  "scripts": {
+    "frontend:install": "npm install --prefix frontend",
+    "frontend:dev": "npm run dev --prefix frontend",
+    "backend:dev": "cd backend && .venv\\Scripts\\python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+    "dev": "npm run frontend:dev",
+    "install:all": "npm run frontend:install && cd backend && .venv\\Scripts\\python -m pip install -r requirements.txt"
+  },
+  "keywords": [
+    "plantcare",
+    "pytorch",
+    "fastapi",
+    "react",
+    "disease-detection"
+  ],
+  "author": "PlantCare AI Team",
+  "license": "ISC"
+}
